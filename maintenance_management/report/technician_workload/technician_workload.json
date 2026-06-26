@@ -1,0 +1,22 @@
+{
+ "add_total_row": 0,
+ "creation": "2024-01-01 00:00:00.000000",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Maintenance Management",
+ "name": "Technician Workload",
+ "owner": "Administrator",
+ "ref_doctype": "PM Schedule",
+ "report_name": "Technician Workload",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Maintenance Manager"
+  }
+ ]
+}

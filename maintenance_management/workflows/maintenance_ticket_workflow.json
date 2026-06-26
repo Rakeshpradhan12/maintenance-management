@@ -1,0 +1,94 @@
+{
+ "name": "Maintenance Ticket Workflow",
+ "document_type": "Maintenance Ticket",
+ "is_active": 1,
+ "workflow_name": "Maintenance Ticket Workflow",
+ "workflow_state_field": "status",
+ "states": [
+  {
+   "state": "Open",
+   "doc_status": 0,
+   "allow_edit": "Maintenance Manager",
+   "is_optional_state": 0,
+   "next_action_email_template": null
+  },
+  {
+   "state": "Assigned",
+   "doc_status": 0,
+   "allow_edit": "Maintenance Manager, Technician",
+   "is_optional_state": 0,
+   "next_action_email_template": null
+  },
+  {
+   "state": "In Progress",
+   "doc_status": 0,
+   "allow_edit": "Technician",
+   "is_optional_state": 0,
+   "next_action_email_template": null
+  },
+  {
+   "state": "Resolved",
+   "doc_status": 0,
+   "allow_edit": "Maintenance Manager",
+   "is_optional_state": 0,
+   "next_action_email_template": null
+  },
+  {
+   "state": "Closed",
+   "doc_status": 1,
+   "allow_edit": "Maintenance Manager",
+   "is_optional_state": 0,
+   "next_action_email_template": null
+  }
+ ],
+ "transitions": [
+  {
+   "state": "Open",
+   "action": "Assign",
+   "next_state": "Assigned",
+   "allowed": "Maintenance Manager",
+   "allow_self_approval": 0,
+   "condition": null
+  },
+  {
+   "state": "Assigned",
+   "action": "Start Work",
+   "next_state": "In Progress",
+   "allowed": "Technician",
+   "allow_self_approval": 1,
+   "condition": null
+  },
+  {
+   "state": "In Progress",
+   "action": "Resolve",
+   "next_state": "Resolved",
+   "allowed": "Technician",
+   "allow_self_approval": 1,
+   "condition": null
+  },
+  {
+   "state": "Resolved",
+   "action": "Close",
+   "next_state": "Closed",
+   "allowed": "Maintenance Manager",
+   "allow_self_approval": 0,
+   "condition": null
+  },
+  {
+   "state": "Resolved",
+   "action": "Reopen",
+   "next_state": "Assigned",
+   "allowed": "Maintenance Manager",
+   "allow_self_approval": 0,
+   "condition": null
+  },
+  {
+   "state": "Assigned",
+   "action": "Cancel",
+   "next_state": "Open",
+   "allowed": "Maintenance Manager",
+   "allow_self_approval": 0,
+   "condition": null
+  }
+ ]
+}

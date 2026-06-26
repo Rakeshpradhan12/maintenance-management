@@ -1,0 +1,17 @@
+{
+ "name": "Ticket Assignment Notification",
+ "enabled": 1,
+ "channel": "Email",
+ "document_type": "Maintenance Ticket",
+ "event": "Value Change",
+ "value_changed": "assigned_technician",
+ "subject": "New Maintenance Ticket Assigned: {{ doc.name }}",
+ "message": "Dear {{ doc.assigned_technician }},\n\nA new maintenance ticket has been assigned to you:\n\nTicket Number: {{ doc.name }}\nOutlet: {{ doc.outlet }}\nAsset: {{ doc.asset }}\nPriority: {{ doc.priority }}\nDescription: {{ doc.description }}\n\nPlease review and take necessary action.\n\nThank you.",
+ "recipients": [
+  {
+   "receiver_by_document_field": "assigned_technician"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 1
+}

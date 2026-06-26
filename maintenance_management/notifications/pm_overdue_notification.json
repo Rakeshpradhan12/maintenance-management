@@ -1,0 +1,19 @@
+{
+ "name": "PM Overdue Notification",
+ "enabled": 1,
+ "channel": "Email",
+ "document_type": "PM Schedule",
+ "event": "Days After",
+ "days_in_advance": 0,
+ "date_changed": "due_date",
+ "condition": "doc.status == 'Overdue'",
+ "subject": "Overdue PM Schedule: {{ doc.pm_task }}",
+ "message": "Dear {{ doc.assigned_technician }},\n\nThis is a reminder that the following PM Schedule is overdue:\n\nPM Task: {{ doc.pm_task }}\nAsset: {{ doc.asset }}\nDue Date: {{ doc.due_date }}\n\nPlease complete this maintenance at the earliest.\n\nThank you.",
+ "recipients": [
+  {
+   "receiver_by_document_field": "assigned_technician"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 1
+}

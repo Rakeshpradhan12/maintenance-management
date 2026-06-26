@@ -1,0 +1,11 @@
+Outlet Code,Outlet Name,City,Zone,Address,Active
+OUT-MUM-001,Mumbai Central,Mumbai,West,123 Main Street Mumbai,1
+OUT-MUM-002,Mumbai Andheri,Mumbai,West,456 Andheri Road Mumbai,1
+OUT-DEL-001,Delhi Connaught Place,Delhi,North,789 CP Road Delhi,1
+OUT-DEL-002,Delhi Dwarka,Delhi,North,101 Dwarka Sector Delhi,1
+OUT-BLR-001,Bangalore MG Road,Bangalore,South,202 MG Road Bangalore,1
+OUT-BLR-002,Bangalore Whitefield,Bangalore,South,303 Whitefield Bangalore,1
+OUT-CHN-001,Chennai T Nagar,Chennai,South,404 T Nagar Chennai,1
+OUT-KOL-001,Kolkata Park Street,Kolkata,East,505 Park Street Kolkata,1
+OUT-HYD-001,Hyderabad Banjara Hills,Hyderabad,South,606 Banjara Hills Hyderabad,1
+OUT-PUN-001,Pune Koregaon Park,Pune,West,707 Koregaon Park Pune,1

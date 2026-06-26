@@ -1,0 +1,11 @@
+Asset Name,Asset Type,Outlet,Installation Date,Serial Number,Manufacturer,Warranty Expiry,Status
+AC Unit 1,Air Conditioner,OUT-MUM-001,2023-01-15,AC-SN-001,Blue Star,2026-01-15,Active
+Chiller 1,Walk-in Chiller,OUT-MUM-001,2023-02-20,CH-SN-001,Voltas,2026-02-20,Active
+Freezer 1,Chest Freezer,OUT-MUM-001,2023-03-10,FR-SN-001,Godrej,2026-03-10,Active
+Fryer 1,Fryer,OUT-MUM-001,2023-04-05,FY-SN-001,Falcon,2025-04-05,Active
+DG Set 1,DG Set,OUT-MUM-001,2023-05-15,DG-SN-001,Kirloskar,2028-05-15,Active
+Fire Ext 1,Fire Extinguisher,OUT-MUM-001,2023-06-01,FE-SN-001,Ceasefire,2024-06-01,Active
+RO Plant 1,RO Plant,OUT-MUM-001,2023-07-10,RO-SN-001,Kent,2026-07-10,Active
+Grease Trap 1,Grease Trap,OUT-MUM-001,2023-08-20,GT-SN-001,Custom,2026-08-20,Active
+AC Unit 2,Air Conditioner,OUT-DEL-001,2023-01-20,AC-SN-002,Blue Star,2026-01-20,Active
+Chiller 2,Walk-in Chiller,OUT-DEL-001,2023-02-25,CH-SN-002,Voltas,2026-02-25,Active

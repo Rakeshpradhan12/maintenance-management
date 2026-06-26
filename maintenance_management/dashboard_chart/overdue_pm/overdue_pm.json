@@ -1,0 +1,15 @@
+{
+ "name": "Overdue PM",
+ "chart_name": "Overdue PM",
+ "chart_type": "Count",
+ "document_type": "PM Schedule",
+ "filters_json": "{\"status\": \"Overdue\"}",
+ "is_public": 1,
+ "is_standard": 1,
+ "module": "Maintenance Management",
+ "number_of_groups": 0,
+ "source": "",
+ "timeseries": 0,
+ "type": "Count",
+ "color": "#FF5733"
+}

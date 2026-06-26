@@ -1,0 +1,10 @@
+include MANIFEST.in
+include requirements.txt
+include license.txt
+include README.md
+recursive-include maintenance_management *.py
+recursive-include maintenance_management *.json
+recursive-include maintenance_management *.js
+recursive-include maintenance_management *.html
+recursive-include maintenance_management *.css
+recursive-include maintenance_management *.md

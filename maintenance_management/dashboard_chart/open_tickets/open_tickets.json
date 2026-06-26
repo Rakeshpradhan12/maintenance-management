@@ -1,0 +1,15 @@
+{
+ "name": "Open Tickets",
+ "chart_name": "Open Tickets",
+ "chart_type": "Count",
+ "document_type": "Maintenance Ticket",
+ "filters_json": "{\"status\": [\"in\", [\"Open\", \"Assigned\", \"In Progress\"]]}",
+ "is_public": 1,
+ "is_standard": 1,
+ "module": "Maintenance Management",
+ "number_of_groups": 0,
+ "source": "",
+ "timeseries": 0,
+ "type": "Count",
+ "color": "#FFC300"
+}
